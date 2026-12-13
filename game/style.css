@@ -1,0 +1,27 @@
+/* Lantern Lake page shell: the canvas is the whole game. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: #0a1626;
+  overflow: hidden;
+}
+#stage {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(120% 120% at 50% 30%, #14304a 0%, #0a1626 70%);
+}
+#lake {
+  width: min(100vw, calc(100vh * 1152 / 648));
+  height: auto;
+  display: block;
+  border-radius: 6px;
+  box-shadow: 0 18px 60px rgba(0, 0, 0, 0.55);
+  cursor: pointer;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
